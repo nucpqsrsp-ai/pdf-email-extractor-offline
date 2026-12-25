@@ -28,7 +28,7 @@ jobs:
 
       - name: Upload EXE as artifact
         uses: actions/upload-artifact@v4
-        with:
+          with:
           name: ExtratorPDF
           path: dist/ExtratorPDF/
         with:
