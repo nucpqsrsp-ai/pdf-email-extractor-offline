@@ -442,7 +442,7 @@ def processar_razao_cnpj(btn, txt_log):
 
         # pasta de saída = pasta do primeiro PDF selecionado
         pasta_saida = os.path.dirname(arquivos[0]) if arquivos else os.getcwd()
-        saida_docx = os.path.join(pasta_saida, "extrair_cnpj_nome.docx")
+        saida_docx = os.path.join(pasta_saida, "extrair_nome_cnpj_valverde.docx")
 
         try:
             salvar_docx_razao_cnpj(pares, saida_docx)
@@ -453,7 +453,7 @@ def processar_razao_cnpj(btn, txt_log):
                 title="Salvar DOCX (Razão + CNPJ) como",
                 defaultextension=".docx",
                 filetypes=[("Documento Word", "*.docx")],
-                initialfile="extrair_cnpj_nome.docx"
+                initialfile="extrair_nome_cnpj_valverde.docx"
             )
             if alt:
                 salvar_docx_razao_cnpj(pares, alt)
