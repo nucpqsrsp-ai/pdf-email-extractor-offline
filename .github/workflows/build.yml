@@ -24,7 +24,7 @@ jobs:
           pip install pypdf python-docx pyinstaller
 
       - name: Build EXE with PyInstaller
-        run: pyinstaller --onefile --windowed emails_pdf_gui.py
+        run: --clean --onedir --noupx --windowed --name emails_pdf_gui.py
 
       - name: Upload EXE as artifact
         uses: actions/upload-artifact@v4
